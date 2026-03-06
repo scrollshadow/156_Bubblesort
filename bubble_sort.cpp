@@ -17,8 +17,20 @@ void input()
     }
     else
     {
-        cout 
+        cout << "Error : maksimal input arrey adalah 20\n";
     }
  } 
+
+ cout << endl;
+ cout << "=====================" << endl;
+ cout << "masukkan elemen array" << endl;
+ cout << "=====================" << endl;
+
+ for (int i = 0; i < n; i++)
+ {
+    cout << "masukkan nilai ke -" << i + 1 << " : ";
+    cin >> a[i];
+ }
 }
+
         

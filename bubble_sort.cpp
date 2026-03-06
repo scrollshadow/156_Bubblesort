@@ -8,7 +8,7 @@ void input()
 {
   while (true)
   {
-    cout << "masukan panjang array : ";
+    cout << "masukkan panjang array : ";
     cin >> n;
 
     if (n <= 20)
@@ -18,18 +18,18 @@ void input()
     }
     else
     {
-      cout << "Erorr : maksimal input array adalah 20\n";
+      cout << "Error : maksimal input array adalah 20\n";
     }
   }
 
   cout << endl;
   cout << "====================" << endl;
-  cout << "masukan elemen array" << endl;
+  cout << "masukkan elemen array" << endl;
   cout << "====================" << endl;
 
   for (int i = 0; i < n; i++)
   {
-    cout << "masukan nilai ke -" << i + 1 << " : ";
+    cout << "masukkan nilai ke -" << i + 1 << " : ";
     cin >> a[i];
   }
 }
@@ -51,7 +51,7 @@ void display()
 void bubbleshort()
 {
   cout <<"\n================" << endl;
-  cout <<"hasil setiiap pass" << endl;
+  cout <<"hasil setiap pass" << endl;
   cout <<"\n================" << endl;
   for (int pass = 1; pass < n; pass++)
   {

@@ -4,13 +4,21 @@ using namespace std;
 int a[20];
 int n;
 
-void input ()
+void input()
 {
-    while (true)
-    {
-        cout << "Masukkan panjang array : ";
-        cin >> n;
+ while (true)  
+ {
+    cout << "Masukkan panjang array : ";
+    cin >> n;
 
-        if (n <= 20)
+    if (n <= 20)
+    {
+        break;
     }
+    else
+    {
+        cout 
+    }
+ } 
 }
+        

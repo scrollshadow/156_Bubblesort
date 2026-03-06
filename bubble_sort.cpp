@@ -4,7 +4,7 @@ using namespace std;
 int a[20];
 int n;
 
-voidinput ()
+void input ()
 {
     while (true)
     {
